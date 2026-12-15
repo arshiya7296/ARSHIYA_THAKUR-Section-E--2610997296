@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Shopping</title>
+
+    <style>
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background-color: lightblue;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+            padding: 15px;
+            background-color: gray;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* Categories */
+        .categories {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .category {
+            flex: 1;
+            padding: 15px;
+            text-align: center;
+        }
+
+        /* Products */
+        .products {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .product-card {
+            flex: 1;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .product-card img {
+            width: 150px;
+            height: 120px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: gray;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>ShopEasy</h1>
+        <input type="text" placeholder="Search products">
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Electronics</a>
+        <a href="#">Fashion</a>
+        <a href="#">Books</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- Categories -->
+    <h2>Product Categories</h2>
+
+    <div class="categories">
+        <div class="category">Electronics</div>
+        <div class="category">Clothing</div>
+        <div class="category">Accessories</div>
+        <div class="category">Books</div>
+    </div>
+
+    <!-- Product Section -->
+    <h2>Our Products</h2>
+
+    <div class="products">
+
+        <div class="product-card">
+            <img src="laptop.jpg" alt="Laptop">
+            <h3>Laptop</h3>
+            <p>Price: ₹45,000</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="mobile.jpg" alt="Mobile">
+            <h3>Mobile</h3>
+            <p>Price: ₹20,000</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="headphones.jpg" alt="Headphones">
+            <h3>Headphones</h3>
+            <p>Price: ₹2,000</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="watch.jpg" alt="Watch">
+            <h3>Watch</h3>
+            <p>Price: ₹1,500</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="shoes.jpg" alt="Shoes">
+            <h3>Shoes</h3>
+            <p>Price: ₹2,500</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product-card">
+            <img src="books.jpg" alt="Books">
+            <h3>Books</h3>
+            <p>Price: ₹500</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ShopEasy. All Rights Reserved.</p>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+    </footer>
+
+</body>
+</html>

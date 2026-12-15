@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #222;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        /* Home Section */
+        .home {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 60px;
+        }
+
+        .home h1 {
+            font-size: 35px;
+        }
+
+        button {
+            background-color: orange;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+
+        /* Common Sections */
+        section {
+            padding: 30px;
+            margin: 20px;
+        }
+
+        h2 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        /* Services Section */
+        .services {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .service {
+            background-color: white;
+            padding: 20px;
+            border: 1px solid gray;
+            flex: 1;
+            text-align: center;
+        }
+
+        /* My Work Section */
+        .projects {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .project {
+            background-color: white;
+            padding: 15px;
+            border: 1px solid gray;
+            flex: 1;
+            text-align: center;
+        }
+
+        .project img {
+            width: 100%;
+            height: 150px;
+        }
+
+        .project:hover {
+            background-color: lightblue;
+        }
+
+        /* Testimonials */
+        .testimonial {
+            background-color: white;
+            padding: 20px;
+            margin: 15px;
+            border-left: 4px solid darkblue;
+        }
+
+        /* Contact Section */
+        .contact {
+            background-color: white;
+            padding: 20px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid gray;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer a {
+            color: orange;
+            margin: 10px;
+            text-decoration: none;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .services, .projects {
+                flex-direction: column;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">My Work</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <h1>Hello, I am Arshiya Thakur</h1>
+
+        <p>Freelancer | Web Developer | Designer</p>
+
+        <button onclick="location.href='#work'">
+            Explore My Work
+        </button>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+
+        <p>
+            I am a passionate freelancer interested in web development,
+            graphic designing, and technology. I enjoy creating
+            attractive websites and learning new skills.
+            My goal is to provide creative and effective solutions
+            to clients.
+        </p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>My Services</h2>
+
+        <div class="services">
+
+            <div class="service">
+                <h3>Web Development</h3>
+                <p>Creating attractive and responsive websites.</p>
+            </div>
+
+            <div class="service">
+                <h3>Graphic Designing</h3>
+                <p>Designing creative graphics and posters.</p>
+            </div>
+
+            <div class="service">
+                <h3>UI/UX Designing</h3>
+                <p>Creating user-friendly website designs.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- My Work Section -->
+    <section id="work">
+        <h2>My Work</h2>
+
+        <div class="projects">
+
+            <div class="project">
+                <img src="project1.jpg" alt="Website Project">
+                <h3>Website Design</h3>
+                <p>A professional business website design.</p>
+            </div>
+
+            <div class="project">
+                <img src="project2.jpg" alt="Graphic Design">
+                <h3>Graphic Design</h3>
+                <p>A creative poster and banner design.</p>
+            </div>
+
+            <div class="project">
+                <img src="project3.jpg" alt="UI UX Design">
+                <h3>UI/UX Design</h3>
+                <p>A simple and user-friendly application design.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <h2>Client Testimonials</h2>
+
+        <div class="testimonial">
+            <p>"Great work! The website was attractive and professional."</p>
+            <h4>- Rahul Sharma</h4>
+        </div>
+
+        <div class="testimonial">
+            <p>"Very creative designs and excellent service."</p>
+            <h4>- Priya Verma</h4>
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <div class="contact">
+
+            <form>
+                <input type="text" placeholder="Your Name">
+
+                <input type="email" placeholder="Your Email">
+
+                <input type="text" placeholder="Subject">
+
+                <textarea rows="5" placeholder="Your Message"></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Arshiya Thakur. All Rights Reserved.</p>
+
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">LinkedIn</a>
+    </footer>
+
+</body>
+</html>
