@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Ordering and Billing System</title>
+</head>
+<body>
+
+<script>
+    // 1. Array of Objects
+    let foodItems = [
+        {id: 1, name: "Pizza", price: 250, available: true},
+        {id: 2, name: "Burger", price: 120, available: true},
+        {id: 3, name: "Pasta", price: 180, available: true},
+        {id: 4, name: "Sandwich", price: 100, available: false},
+        {id: 5, name: "Noodles", price: 150, available: true}
+    ];
+
+    // 2. JavaScript Data Types
+    let price = 250;                  // Number
+    let itemName = "Pizza";           // String
+    let available = true;             // Boolean
+    let discount = null;               // Null
+    let customerAddress;               // Undefined
+    let food = {name: "Pizza"};        // Object
+    let menu = ["Pizza", "Burger"];    // Array
+
+    console.log("Data Types:");
+    console.log(price, itemName, available, discount,
+                customerAddress, food, menu);
+
+    // 3. Accept Customer Details
+    let customerName = prompt("Enter your name:");
+    let quantity = Number(prompt("Enter quantity:"));
+
+    // 4. Check Membership
+    let isMember = confirm("Are you a registered member?");
+
+    // 5. find() Method
+    let selectedItem = foodItems.find(item => item.id === 1);
+    console.log("Selected Food Item:");
+    console.log(selectedItem);
+
+    // 6. map() Method
+    let availableItems = foodItems
+        .filter(item => item.available === true)
+        .map(item => item.name);
+
+    console.log("Available Food Items:");
+    console.log(availableItems);
+
+    // 7. filter() Method
+    let cheapItems = foodItems.filter(item => item.price < 200);
+    console.log("Food Items Below Rs. 200:");
+    console.log(cheapItems);
+
+    // 8. forEach() Method
+    console.log("Available Items and Prices:");
+    foodItems.forEach(item => {
+        if (item.available) {
+            console.log(item.name, item.price);
+        }
+    });
+
+    // 9. reduce() Method
+    let totalMenuValue = foodItems.reduce((total, item) => {
+        return total + item.price;
+    }, 0);
+
+    console.log("Total Menu Value:", totalMenuValue);
+
+    // 10. Arithmetic and Assignment Operators
+    let totalAmount = selectedItem.price * quantity;
+    totalAmount += 0; // Assignment operator
+
+    // 11. Comparison and Logical Operators
+    let isEligible = isMember === true && totalAmount >= 500;
+    let isOrderAbove500 = totalAmount >= 500;
+
+    console.log("Registered Member:", isMember);
+    console.log("Order Amount >= 500:", isOrderAbove500);
+    console.log("Discount Eligible:", isEligible);
+
+    // 12. Ternary Operator - Discount
+    let discountRate = totalAmount >= 500
+        ? (isMember ? 0.15 : 0.05)
+        : 0;
+
+    let discountAmount = totalAmount * discountRate;
+    let finalAmount = totalAmount - discountAmount;
+
+    // 13. Final Billing Summary
+    alert(
+        "----- FOOD BILL -----\n" +
+        "Customer Name: " + customerName + "\n" +
+        "Food Item: " + selectedItem.name + "\n" +
+        "Quantity: " + quantity + "\n" +
+        "Total Amount: Rs. " + totalAmount + "\n" +
+        "Discount: Rs. " + discountAmount + "\n" +
+        "Final Payable Amount: Rs. " + finalAmount
+    );
+
+</script>
+
+</body>
+</html>
